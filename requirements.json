@@ -1,0 +1,5 @@
+{
+  "Div2A": { "time": 1, "space": 256 },
+  "Div2C": { "time": 2, "space": 256 },
+  "Div1B": { "time": 2, "space": 512 }
+}
